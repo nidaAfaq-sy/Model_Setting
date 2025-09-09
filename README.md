@@ -1,5 +1,3 @@
-dapt:
-
 Math Assistant
 
 This project demonstrates how to build an AI-powered assistant that can use tools to solve problems. It is based on the Agent, Runner, and function_tool abstractions, allowing you to define tools, wrap them in an agent, and run conversations with them.
@@ -68,3 +66,4 @@ Add new tools by defining functions with the @function_tool decorator.
 Change agent behavior via ModelSettings (temperature, max tokens, tool choice).
 
 Switch between Runner.run (async) and Runner.run_sync (sync) depending on your application.
+
